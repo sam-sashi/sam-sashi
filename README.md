@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Samin! 👋
 
-<!--
-**sam-sashi/sam-sashi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | 💻 Tech Enthusiast | 🎨 Creative Designer
 
-Here are some ideas to get you started:
+I'm a Computer Science student interested in exploring different areas of technology, programming, and digital creativity. I enjoy learning new skills, experimenting with ideas, and working on creative and technical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Image Processing & Computer Vision
+- Cybersecurity & Post-Quantum Cryptography
+- Python Programming
+- Java Development
+- Web Design & Development
+- Video Editing & Digital Content Creation
+- Advertising & Promotional Label Design
+
+### 🛠️ Technologies & Tools
+- Python
+- HTML
+- C & C++
+- LaTeX
+- Video Editing Tools
+- Graphic Design Tools
+
+### 🌱 Currently Learning & Exploring
+- Python Programming
+- Java Programming
+- Artificial Intelligence
+- Web Development
+- Image Analysis & Image processing 
+- Probability & Statistics
+- Cryptography
+
+### 🎨 Creative Side
+Beyond programming, I enjoy video editing, digital design, and creating advertising and promotional labels. I love combining creativity with technology.
+
+### 🔬 Research Interests
+Performance Overhead of Side-Channel Countermeasures in Post-Quantum Cryptography Implementations
+
+### 📫 Connect with Me
+- Telegram: (https://t.me/SaminShahsavar)
+- E-mail:(saminshahsavar@gmail.com)
+
+
